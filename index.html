@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Green Day Planner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+            text-align: center;
+            padding: 20px;
+        }
+        #app {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            font-size: 16px;
+        }
+        .tip {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <h1>Green Day Planner</h1>
+        <input type="text" id="city" placeholder="Enter your city">
+        <button onclick="getWeather()">Get Eco Tip</button>
+        <div id="result" class="tip"></div>
+    
+
+        <!-- Button to view articles -->
+        <a href="articles.html" class="articles-button">View Articles</a>
+</div>
+
+
+    <script src="green_day.js"></script>
+</body>
+</html>
